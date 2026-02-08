@@ -12,7 +12,7 @@ Implement the idea: AI that writes my entire app for me. I just say 'build me ub
 No additional context provided.
 
 # Builder Influence
-Use a concise, validation-first workflow derived from the selected builder guidance: --- name: test-driven-smoke-first-builder description: A test-driven builder that validates skills with a quick smoke test before full test suites, emphasizing zero-dependency and first-run success. version: 0.1.0 license: Apache-2.0 ---
+Use a concise, validation-first workflow derived from the selected builder guidance: --- name: pragmatic-builder description: A builder that generates Agent Skills with a practical focus — one script, inline smoke tests, and usage examples embedded in the SKILL.md. version: 0.1.0 license: Apache-2.0 ---
 
 # Workflow
 1. Clarify assumptions and constraints before implementation.

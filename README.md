@@ -6,4 +6,4 @@ Idea prompt: AI that writes my entire app for me. I just say 'build me uber but 
 None
 
 ## Notes
-Generated using builder `test-driven-smoke-first-builder` (be3417e1-32a1-402c-af7e-420684b8f1ae) with fitness 0.500.
+Generated using builder `pragmatic-builder` (c47497f1-04b2-46be-a320-e4ee4e18a360) with fitness 0.374.
